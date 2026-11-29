@@ -95,6 +95,8 @@ Other options are mail or slack which you can find in my websites. You will easl
 # Deployment
 
 Want to use the Trained AI? The final 3-million step model weights are officially hosted on Hugging Face. You can pull the AI directly into your own Python projects via the huggingface_sb3 library:
+WebLink:- https://huggingface.co/Dixit106/ppo-LunarLander-v3
+
 ```Bash
 from huggingface_sb3 import load_from_hub
 from stable_baselines3 import PPO
