@@ -94,6 +94,15 @@ Other options are mail or slack which you can find in my websites. You will easl
 
 # Deployment
 
+### Option 1: Live Browser Simulator (No Setup Required)
+Test the trained AI directly in your browser across Earth, Mars, and Moon gravities and all 4 weather tiers:
+* **Live App:** https://lander-ppo-demo.streamlit.app/
+
+### Option 2: Standalone Windows Executable (.exe)
+On Windows and don't want to install Python? Download the standalone bundle (includes `human_play.py`, wind/gravity evaluations, and the pre-trained model weights):
+* **Download:** [Lander-PPO-Windows.exe (GitHub Releases)](https://github.com/Dixit106/Lander-PPO/releases)
+(It's a bit buggy though so i recommend using Webversion unless you want to play human_play.py yourself)
+
 Want to use the Trained AI? The final 3-million step model weights are officially hosted on Hugging Face. You can pull the AI directly into your own Python projects via the huggingface_sb3 library:
 WebLink:- https://huggingface.co/Dixit106/ppo-LunarLander-v3
 
