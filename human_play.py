@@ -14,7 +14,8 @@ def main():
 
     # Initialize Pygame event capture
     pygame.init()
-
+    pygame.event.pump()
+    
     console.print("[bold yellow]CONTROLS:[/bold yellow]")
     console.print(" [UP ARROW] or [W]: Fire Main Engine")
     console.print(" [LEFT ARROW] or [A]: Fire Right Thruster to Push Left")
